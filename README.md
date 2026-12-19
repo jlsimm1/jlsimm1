@@ -33,15 +33,18 @@ flowchart TD
 - **A maintenance agent** handles hosting setups, writes kits and runs backups. **A scheduled agent** runs every two hours to keep stalled work moving.
 - **Everything lives in shared status files, not chat,** so any agent can pick up where another left off.
 
+The full write-up, with the build path and real review examples: [agent-software-studio](https://github.com/jlsimm1/agent-software-studio).
+
 I run a separate team of projects in Google Gemini with the same process.
 
 ## Featured work
 
 | Project | What it is | Status | Built with |
 | --- | --- | --- | --- |
-| [Annarium](https://annarium.com) | A suite of twenty-two AI agents that automates everyday personal tasks. Its chronicle agent turns the photos and videos already on your computer into a written, mapped chronicle of your years; other agents cover health, money and entertainment. Customer accounts, agent code that runs on the customer's own machine, an API, a web front end, a database and background workers for long-running jobs. | Private beta, close to launch | Python (FastAPI), Next.js, MySQL, GitHub Actions |
-| Motorsports software suite (confidential) | A full-service software suite for professional race teams, from telemetry data to marketing: a ten-site platform covering team operations, crew, partners, fans and data. | Private preview | PHP, Python |
-| [thinkwillett.com](https://thinkwillett.com) | Book ratings, reviews and summaries organized by the reviewer's profession, with member accounts. Every deploy first runs an end-to-end test of the accounts against a real database. | Beta | PHP, MySQL, GitHub Actions |
+| [Annarium](https://annarium.com) ([case study](https://github.com/jlsimm1/annarium-case-study)) | A private-life suite of 22 AI agents that run on the customer's own computer, not on a server. Its Memory agent turns a person's photo and video folders into a private page of their years without moving or editing a single file; other agents cover health, money, entertainment and more. Customer accounts with encrypted personal details, and agents kept apart so each reads only its own data. | In development | Python, PHP, MySQL, GitHub Actions |
+| [GridHelm](https://github.com/jlsimm1/gridhelm-case-study) | A command center for racing teams: one subscription and one sign-in for every part of running a team, with eight roles and one access table, a walled-off space for each team, and modules for sponsorship, crew and race operations. Replaces ten earlier single-purpose racing sites. | Private preview | PHP, MySQL, GitHub Actions |
+| [Gig board for musicians and venues](https://github.com/jlsimm1/musician-gig-board) | A free, two-way gig board: hosts post dates with the pay always shown, acts share an availability booking page, and verified pay reports show what venues really pay without naming the act. | Private preview | PHP, MySQL, GitHub Actions |
+| [thinkwillett.com](https://thinkwillett.com) ([case study](https://github.com/jlsimm1/thinkwillett-case-study)) | Book ratings, reviews and summaries organized by the reviewer's profession, with member accounts. Every deploy first runs an end-to-end test of the accounts against a real database. | Beta | PHP, MySQL, GitHub Actions |
 | [U BBQ LLC](https://ubbqllc.com) | Site for an onsite barbecue catering and smoker-trailer rental business: a page per rental unit, a booking form, and a journal of more than 30 articles. | Live | PHP, GitHub Actions |
 | [jeffery.consulting](https://jeffery.consulting) | My AI advisory practice: service and pricing pages, published insights, and a tested deploy pipeline. | Live | HTML, CSS, GitHub Actions |
 | Private estate website (confidential) | A content site for a private hospitality property, with a journal and RSS feed. A custom build tool generates the pages from plain-text sources, so a new article is one file. | Live | HTML, Node.js |
