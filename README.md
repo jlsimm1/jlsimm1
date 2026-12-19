@@ -46,6 +46,17 @@ I run a separate team of projects in Google Gemini with the same process.
 | [jeffery.consulting](https://jeffery.consulting) | My AI advisory practice: service and pricing pages, published insights, and a tested deploy pipeline. | Live | HTML, CSS, GitHub Actions |
 | Private estate website (confidential) | A content site for a private hospitality property, with a journal and RSS feed. A custom build tool generates the pages from plain-text sources, so a new article is one file. | Live | HTML, Node.js |
 
+## In development
+
+Four products my Google Antigravity agent team is building now. The names are working names, and the previews are not public yet. Each one runs automated checks before every deploy.
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| PawBeacon | A privacy-first lost-and-found pet finder for Northeast Ohio. Owners post a lost or found pet in about a minute, sightings within 10 miles are matched automatically, and a map filters alerts by ZIP code and distance. Photo location data is stripped on upload, owners and finders message each other without exposing contact details, and every alert gets a printable QR-code flyer. Also includes community boards, a verified shelter directory, a "Happy Tails" reunion gallery and emergency guides. | PHP (Laravel), MariaDB, Leaflet |
+| LoreLine | A citation-backed encyclopedia of the stories behind songs, films, TV and books. A publish gate keeps a page from going live until it has at least 350 words of original commentary, two verified primary sources and two lore sections, and no full lyrics or scripts. It includes an editorial admin with a review workflow, structured data for search engines, click-to-load video and music embeds, and a one-click 45-second video script for each entry. | PHP, MariaDB, Python |
+| SevenLinks | A daily puzzle: connect two unrelated ideas in seven hops or fewer across a knowledge graph of 100 topics, from astronomy to cinema. An offline Python pipeline builds each puzzle with a shortest-path search, proves it has no dead ends and keeps a 30-day cache. Par scores, hints, streaks, a past-puzzle archive, friend challenges, a live leaderboard and a spoiler-free share card. | JavaScript, PHP, MariaDB, Python |
+| [Chrono-City](https://github.com/jlsimm1/chrono-city) | A point-and-click time-travel adventure set in real cities, with public code. Each city is a JSON pack, starting with a three-act campaign in Canton, Ohio, and a Python pipeline builds new cities from Wikidata, Wikipedia and OpenStreetMap, then proves each one can be finished. Seven cities are playable. | JavaScript, Python, GitHub Actions |
+
 ## How I build
 
 - **Plan first, then build.** The plan is written in Claude and handed to Claude Code as a brief: the goal, the rules, and how to test it.
@@ -70,5 +81,6 @@ Claude, Claude Code, Google Antigravity, ChatGPT, Gemini, Grok, Perplexity · Gi
 
 Remote AI work, contract or full-time: building with AI coding tools, AI training and evaluation, and AI operations and project roles.
 
+- Email: simmons@jeffery.consulting
 - Web: [jeffery.consulting](https://jeffery.consulting)
 - LinkedIn: [linkedin.com/in/jlsimm](https://www.linkedin.com/in/jlsimm)
